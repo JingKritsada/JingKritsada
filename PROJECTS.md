@@ -26,6 +26,8 @@ A map and directory of durian orchards. Visitors filter orchards and plan a rout
 
 An iPhone app where engineering students trade used hardware. The buyer's card is charged only after they confirm they have the item. Team project.
 
+<img src="https://raw.githubusercontent.com/JingKritsada/swift-practice/main/docs/screens/start.png" width="21%" alt="CEDT Marketplace on a phone: the start screen, with Login and Register buttons">
+
 `SwiftUI` `Node.js` `PostgreSQL` `Stripe`
 
 [Code](https://github.com/JingKritsada/swift-practice)
