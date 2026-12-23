@@ -6,15 +6,12 @@ Email: [jing.kritsada@gmail.com](mailto:jing.kritsada@gmail.com)
 
 ### Selected work
 
-**Kreng-jai Bridge** ([screens and code](https://github.com/JingKritsada/huawei-cloud-practice))<br>An AI agent in LINE that asks team members privately what they are too polite to say, then passes it to the manager without a name. On 80 synthetic test messages, an AI attacker named the right author 7.5% of the time, down from 100%. Entry for the Huawei ICT Competition 2026.<br>`Python` `PostgreSQL` `Redis` `Huawei Cloud`
+- **Kreng-jai Bridge** ([screens](https://github.com/JingKritsada/JingKritsada/blob/main/PROJECTS.md#kreng-jai-bridge), [code](https://github.com/JingKritsada/huawei-cloud-practice)) `Python` `PostgreSQL` `Redis` `Huawei Cloud`
+- **Thai Durian Pitlok** ([screens](https://github.com/JingKritsada/JingKritsada/blob/main/PROJECTS.md#thai-durian-pitlok), [live demo](https://rak-thai-durian.vercel.app), [code](https://github.com/JingKritsada/rak-thai-durian)) `React` `TypeScript` `Leaflet`
+- **CEDT Marketplace** ([about](https://github.com/JingKritsada/JingKritsada/blob/main/PROJECTS.md#cedt-marketplace), [code](https://github.com/JingKritsada/swift-practice)) `SwiftUI` `Node.js` `PostgreSQL` `Stripe`
+- **Co-working Reservation** ([about](https://github.com/JingKritsada/JingKritsada/blob/main/PROJECTS.md#co-working-reservation), [code](https://github.com/JingKritsada/coworking-reservation)) `Next.js` `Express` `PostgreSQL`
 
-<img src="https://raw.githubusercontent.com/JingKritsada/huawei-cloud-practice/main/docs/screens/home-desktop.png" width="74%" alt="Kreng-jai Bridge on a computer: how one private worry becomes anonymous team feedback"> <img src="https://raw.githubusercontent.com/JingKritsada/huawei-cloud-practice/main/docs/screens/manager-phone.png" width="21%" alt="Kreng-jai Bridge on a phone: the manager sees one theme shared by 3 to 5 people">
-
-**Thai Durian Pitlok** ([live demo](https://rak-thai-durian.vercel.app), [code](https://github.com/JingKritsada/rak-thai-durian))<br>A map and directory of durian orchards. Visitors filter orchards and plan a route. Owners manage their own page.<br>`React` `TypeScript` `Leaflet`
-
-**CEDT Marketplace** ([code](https://github.com/JingKritsada/swift-practice))<br>An iPhone app where engineering students trade used hardware. The buyer's card is charged only after they confirm they have the item. Team project.<br>`SwiftUI` `Node.js` `PostgreSQL` `Stripe`
-
-**Co-working Reservation** ([diagrams and code](https://github.com/JingKritsada/coworking-reservation))<br>Space booking with user and admin roles. A user who does not show up is banned from booking for 30 days. Team project.<br>`Next.js` `Express` `PostgreSQL`
+[Project details and pictures](https://github.com/JingKritsada/JingKritsada/blob/main/PROJECTS.md)
 
 ### Activity
 
